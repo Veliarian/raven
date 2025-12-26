@@ -1,0 +1,6 @@
+[submodule "raven-api"]
+	path = raven-api
+	url = git@github.com:Veliarian/raven-api.git
+[submodule "raven-client"]
+	path = raven-client
+	url = git@github.com:Veliarian/raven-client.git
